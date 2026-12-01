@@ -1,0 +1,31 @@
+{
+  "best_model_name": "XGBoost",
+  "numeric_features": [
+    "usia",
+    "lama_bekerja_tahun",
+    "pendapatan_tahunan",
+    "skor_kredit",
+    "lama_riwayat_kredit_tahun",
+    "aset_tabungan",
+    "hutang_saat_ini",
+    "gagal_bayar_tercatat",
+    "tunggakan_2thn_terakhir",
+    "catatan_negatif",
+    "jumlah_pinjaman",
+    "suku_bunga",
+    "rasio_hutang_terhadap_pendapatan",
+    "rasio_pinjaman_terhadap_pendapatan",
+    "rasio_pembayaran_terhadap_pendapatan"
+  ],
+  "categorical_features": [
+    "status_pekerjaan",
+    "tipe_produk",
+    "tujuan_pinjaman"
+  ],
+  "target_column": "status_pinjaman",
+  "target_mapping_note": "0 = kelas negatif, 1 = kelas positif (cek definisi asli dataset)",
+  "cv_f1_macro_mean": 0.9287062940555975,
+  "holdout_test_f1_macro": 0.9247544333589057,
+  "holdout_test_accuracy": 0.9257,
+  "seed": 42
+}
