@@ -1,10 +1,8 @@
 streamlit>=1.32
-pandas>=1.5
-numpy>=1.23
-scikit-learn>=1.2
+scikit-learn==1.6.1
 xgboost>=1.7
+numpy>=1.23
+pandas>=1.5
+scipy>=1.10
 joblib>=1.2
 matplotlib>=3.6
-scipy>=1.10
-scikit-posthocs>=0.7
-kaggle>=1.6
